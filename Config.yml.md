@@ -64,3 +64,26 @@ Translation:
 ```
 
 </details>
+
+
+***
+
+### Tag item in GUI:
+
+You can edit default look of tag items in GUI here. <br />
+Possible placeholders: `%tagname%`, `%info%` (info about tag, can be edited in Tags.yml), `%player%` (players name), `%tag%` (tag format, how tag will looks for example in chat). <br />
+You can also edit default tags permission here
+<br />
+
+```
+    Default:
+      Material: "NAME_TAG"
+      Name: "&5&l» &7%tagname%"
+      Lore:
+      - "&7Info: &f%info%"
+      - "&7Tag: &f%tag%"
+      - ""
+      - "%tag% &7%player%"
+      # Permission example: amazingtags.%tagname% -> amazingtags.owner or amazingtags.default
+      Permission: "amazingtags.tag.%tagname%"
+```
