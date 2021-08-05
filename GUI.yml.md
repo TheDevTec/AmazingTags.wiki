@@ -10,6 +10,7 @@ Here you can find the default GUI.yml.
 
 ```
 GUI:
+  # Title of AmazingTags GUI -> /tags
   Title: "!#8602e1&lAmazing!#c148f3!#c148f3&lTags!#f74c34"
   
   Items:
