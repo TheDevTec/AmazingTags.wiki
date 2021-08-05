@@ -42,3 +42,8 @@ Tag permission - In Config.yml. Default: `amazingtags.tag.%tagname%​`<br />
 
 ### Placeholder:
 `%amazingtags_tag%​`
+
+### Configuration
+* [Config.yml](https://github.com/TheDevTec/AmazingTags/wiki/Config.yml)
+* [GUI.yml](https://github.com/TheDevTec/AmazingTags/wiki/GUI.yml)
+* [Tags.yml](https://github.com/TheDevTec/AmazingTags/wiki/Tags.yml)
