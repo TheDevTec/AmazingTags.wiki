@@ -12,8 +12,8 @@ This plugin is very easy to set up and configure. You can easily create a new ta
 ### Required
 
 * [TheAPI](https://www.spigotmc.org/resources/%E2%9C%85-theapi-%E2%9C%85-1-7-10-latest.72679/)
-* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 * **Optional:**
+     * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - In our plugin you do not need PlaceholderAPI plugin to use our placeholders, but in other plugins you do need this plugin 😝 
      * [ServerControlReloaded ](https://www.spigotmc.org/resources/%E2%9A%A1-server-control-reloaded-%E2%9A%A1-1-7-10-latest.71147/)- Supports HEX and Gradient colours in chat
 
 </br></br>
