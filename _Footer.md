@@ -1,7 +1,5 @@
-### Join our Discord support server!
-
-<center>
-<a href="https://discord.gg/5xFw8tmfYj" title="Join our Discord" target="_blank">
-<img src="https://www.high-voltage.cz/hvobsah/discord.png" width="200" height="68">
-</a>
-</center>
+<p align="center">
+  <a href="https://discord.gg/5xFw8tmfYj">
+    <img src="https://discord.com/api/guilds/579029317561090078/widget.png?style=banner2" alt="Discord Invite"/>
+  </a>
+</p>
