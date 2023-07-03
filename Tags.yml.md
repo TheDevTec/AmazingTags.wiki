@@ -82,7 +82,7 @@ tags:
   default:
     tag: "THIS"
 ```
-All other settings are completely optional. But this page is going to show you some examples. You can create 
+All other settings are completely optional. But this page is going to show you some examples anyway.
 
 ### Example 1
 > We're starting slowly
