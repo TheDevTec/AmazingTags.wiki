@@ -103,3 +103,105 @@ tags:
 This example is changing name, item, lore and even displayName of menu item.
 
 <img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/f3dd73bf-0de8-4e2d-9881-1589835902e9" alt="Example 5 image" width="388" height="210">
+
+
+
+
+
+***
+
+<!-- Older versions and examples -->
+
+## Older versions
+
+<details>
+
+<summary> Version 1.1</summary>
+
+**We recomend updating plugin to more recent version!**
+
+> Link to downloable jar file: [here](https://github.com/TheDevTec/AmazingTags/releases/tag/1.1)
+
+### Default Tags.yml (Plugin version [1.1](https://github.com/TheDevTec/AmazingTags/releases/tag/1.1))
+
+<details>
+  <summary>Tags.yml file</summary>
+
+```yml
+#    EXAMPLE:
+#Tags:
+#  example:
+#    # Tag format that it will use
+#    Tag: "&4&lOwner &8&l|&7"
+#    # Information that will appear in GUI. Use %info% for this text to appear.
+#    Info: "Owner tag"
+#    # You can enable or disable tag
+#    Enabled: true
+#
+#    # This options are not needed. Just if you want something special for one specific tag...
+#    Permission: "specialperm.tag.owner"
+#    Name will be on material in GUI
+#    Name: ""
+#    Lore: []
+#    Type: "DIAMOND"
+#    Head: ""
+#    Select:
+#      Commands: []
+#      Messages: []
+
+Tags:
+  Owner:
+    Tag: "&4&lOwner &8&l|&7"
+    Info: "Owner tag"
+    Enabled: true
+```
+
+</details>
+
+## Examples:
+
+### Example #1
+> This example uses Default tag format from Config.yml (also older one)
+
+```yml
+Tags:
+  Example1:
+    Tag: "&4&lOwner &8&l|&7"
+    Info: "Owner tag"
+```
+
+<img src="https://i.imgur.com/tef0ttR.png" alt="Example2" width="351" height="267">
+
+
+### Example #2
+> This example is using more settings. (custom name, material, lore)
+
+```yml
+Tags:
+  Example2:
+    Tag: "&6&lCustomTag &8&l|&7"
+    Info: "Custom tag"
+    Name: "&6&lCustomTag &8&l|&7"
+    Lore:
+   - "&7This is CustomTag!!!"
+    - "&7"
+    - "%tag% %player%"
+    Type: "DIAMOND"
+```
+
+<img src="https://i.imgur.com/DclrYrb.png" alt="Example3" width="354" height="273">
+
+
+### Example #3
+> This example is using head from the [Head Database](https://www.spigotmc.org/resources/head-database.14280/) plugin.
+```yml
+Tags:
+  Tag2:
+    Tag: "!#12aa00&lAmazing tag!#02bbdc &8&l|&7"
+    Info: "Amazing tag"
+    Head: "hdb:13476"
+```
+
+<img src="https://i.imgur.com/g2CN6ry.png" alt="Example4" width="400" height="270">
+
+</details>
