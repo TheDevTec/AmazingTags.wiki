@@ -29,9 +29,10 @@ Tag can be a text that appears, for example, before a players's name. Player can
 </br></br>
 
 ### Commands:
-/Tags - Open GUI</br>
-/Tags Reload - Reload configs</br>
-/Tags Create <name> <format> - Create new tag​</br>
+* /Tags Help - Prints these messages
+* /Tags - Open GUI
+* /Tags Reload - Reload configs
+* /Tags Create <name> <format> - Create new tag​
 
 ### Permissions:
 Main - Can be edited in Config.yml. Default: `amazingtags.command`<br />
@@ -43,6 +44,6 @@ Tag permission - In Config.yml. Default: `amazingtags.tag.%tagname%​`<br />
 `%amazingtags_tag%​`
 
 ### Configuration
-* [Config.yml](https://github.com/TheDevTec/AmazingTags/wiki/Config.yml)
+* [Tag configuration](Tag-configuration)
 * [GUI.yml](https://github.com/TheDevTec/AmazingTags/wiki/GUI.yml)
 * [Tags.yml](https://github.com/TheDevTec/AmazingTags/wiki/Tags.yml)
