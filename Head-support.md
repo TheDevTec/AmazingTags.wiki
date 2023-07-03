@@ -1,3 +1,8 @@
+**THIS IS OLD PAGE, ONLY VERSION [1.1](https://github.com/TheDevTec/AmazingTags/releases/tag/1.1) SUPPORTED THIS**
+> New version also supports head items, but there is slightly differrent configuration!
+
+***
+
 You can use Heads as Items in GUI! It is easy to use and configure!
 
 ## Possibilities:
