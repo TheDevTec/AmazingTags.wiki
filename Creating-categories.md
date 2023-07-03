@@ -91,7 +91,7 @@ categories:
 
 ## Example
 
-For this example I'm going to use tags that we created in [`Editing Tag item options`](./Tag-item-options) example.
+For this example I'm going to use tags that we created in [`Setting up Tags`](./Setting-up-Tags) example.
 
 
 ```yml
