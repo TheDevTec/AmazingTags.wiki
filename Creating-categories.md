@@ -38,6 +38,7 @@
 </details>
 
 There is no need to use all available settings. The only think you need to set is item and content.
+
 ```yml
 categories:
   test:
@@ -93,10 +94,57 @@ categories:
 
 For this example I'm going to use tags that we created in [`Setting up Tags`](./Setting-up-Tags) example.
 
+<details>
+  <summary>Tags that we created.</summary>
+
+```yml
+tags:
+  default:
+    tag: "&7&lPlayer &8&l|&7"
+    info: "Default tag"
+    enabled: true # ALL tags enabled unless specified otherwise
+  example:
+    tag: "&eExample tag &8&l|&7"
+    select:
+      commands:
+      - "say Selected Exampe tag"
+      messages:
+      - "Custom message! You selected Eample tag!! Wooo!!"
+  superSteve:
+    tag: "&c&lSuper&f&lSteve &7&l|"
+    name: "Super Steve" # "Super Steve" looks better than "superSteve" right? :D
+    item:
+      type: "PLAYER_HEAD"
+      head:
+        type: "VALUES"
+        owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTlmNGQ4YjlkZjJmOGMzZjBhYTNlNDAwOTFmNzhmZTc3OTc4Y2FkY2IwMGFjMmY0OWU4ZTIxNWI4NTIwMzZlNSJ9fX0="
+  devtec:
+    tag: "!#15de95&lDevTec!#12f3e6 &7&l|"
+    item:
+      type: "EMERALD"
+  custom:
+    tag: "&2&lTotalyCustom &7&l|"
+    info: "Fully modified tag!"
+    name: "Modify? Not modify!"
+    item:
+      type: "SUNFLOWER"
+      displayName: "&4&l» %tag_format% &4&l«"
+      lore:
+      - "&7Format: &f%tag_format%"
+      - "&7Info:"
+      - "  &7• &f%tag_info%"
+      - "  &7• %tag_status%"
+      - ""
+      - "%tag_format% &7%player%"
+```
+
+</details>
+
+So we are going to create something like this:
 
 ```yml
 categories:
-  prefixy:
+  ranks:
     content:
     - "default"
     - "devtec"
@@ -118,8 +166,7 @@ categories:
       type: "LIME_STAINED_GLASS_PANE"
       lore:
       - "&7"
-      - "&7Zde naleznete tagy související s RPG"
-      - "&7Tyto tagy se dají získat pouze na RPG serveru"
+      - "&7Here you can find all RPG tags"
       slot: 22
     special: "ALL"
   all:
@@ -129,7 +176,13 @@ categories:
       type: "YELLOW_STAINED_GLASS_PANE"
       lore:
       - "&7"
-      - "&7Zde naleznete všechny tagy"
+      - "&7Here you can find everything"
       slot: 24
     special: "ALL"
 ```
+
+After `/Tags` command we will see this:
+
+<img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/47f33da0-65c7-406c-af32-968be56e40b8" alt="Menu image" width="348" height="253">
+
+Three items in menu. Three categories.
