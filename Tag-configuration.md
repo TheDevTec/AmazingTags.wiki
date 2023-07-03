@@ -10,7 +10,7 @@ In this file you can create or edit tags and items that will be in `/tag` menu. 
 
 
 * [Setting up Tags](./Tag-item-options)
-* Creating categories
+* [Creating categories](./Creating-categories)
 * Developers Guide (TODO)
 
 <details>
