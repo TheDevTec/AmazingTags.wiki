@@ -1,5 +1,50 @@
 > Setting up `tags` items.
 
+<details>
+  <summary>All options</summary>
+
+```yml
+#### EXAMPLE
+#tags:
+#  example:
+#    # The format you want the tag to have
+#    tag: "&4&lOwner &8&l|&7"
+#    # Information that will appear instead of %tag_info% in gui
+#    info: "Owner tag"
+#    enabled: true # ALL TAGS WITHOUT THIS SETTING ARE ENABLED
+#
+#    # These options are not needed. For example if you want something special for one specific tag
+#    permission: "specialperm.tag.owner"
+#    # Special Name, used instead of path name. 
+#    # Example: official name is superTag05 but you don't want player to see this. So you can use this.
+#    name: "SuperExample"
+#
+#    # Special actions when tag is selected
+#    select:
+#      commands: []
+#      messages: []
+#    
+#    # You can find all item options here: https://github.com/TheDevTec/TheAPI/wiki/ItemMaker
+#    item:
+#      type: "DIAMOND" # YOU ALWAYS NEED TYPE IF YOU WANT TO CHANGE SOMETHING (just name or lore).
+#      # displayName will be on material in GUI
+#      displayName: "&7&l» %tag_name%"
+#      lore: []
+#      # If you want to have HEAD as item, you need to set type to "PLAYER_HEAD"¨
+#      # and use these settings:
+#      head: 
+#        type: ""
+#        owner: ""
+
+tags:
+  default:
+    tag: "&7&lPlayer &8&l|&7"
+    info: "Default tag"
+    enabled: true # ALL tags enabled unless specified otherwise
+```
+
+</details>
+
 There is no need to use all available settings. The only think you need to set is tag's format.
 ```yml
 tags:
