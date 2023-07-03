@@ -1,5 +1,5 @@
 * [Home](./)
 * [Tag configuration](Tag-configuration)
-  * [Setting up Tags](Tag-item-options)
+  * [Setting up Tags](Setting-up-Tags)
   * [Creating categories](Creating-categories)
   * Developers Guide
