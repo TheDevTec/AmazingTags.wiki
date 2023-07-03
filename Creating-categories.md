@@ -86,50 +86,50 @@ categories:
 | PERM | not empty | Will show all tags from `content` list that player can use |
 
 
+***
+
+
+## Example
+
+For this example I'm going to use tags that we created in [`Editing Tag item options`](./Tag-item-options) example.
+
+
+```yml
 categories:
   prefixy:
     content:
-    - ""
+    - "default"
+    - "devtec"
     item:
       displayName: "#898ec6&l» &7Admin ranks"
-      #type: MATERIAL
       type: "ORANGE_STAINED_GLASS_PANE"
       lore:
       - "&7"
-      - "&7Zde naleznete prefixy ateau, vipček, hráče"
+      - "&7Hee you can find all admin ranks"
       slot: 20
-    # Special options: ALL, PERM,
-    # ALL_CONTENT - will show all tags (need to add tags in content)
-    # ALL - will show all tags (not needed to add tags in content)
-    # PERM - just tags you have perms on
     special: "ALL"
-
   rpg:
     content:
-    - ""
+    - "example"
+    - "superSteve"
+    - "custom"
     item:
       displayName: "#898ec6&l» &7RPG tags"
-      #type: MATERIAL
       type: "LIME_STAINED_GLASS_PANE"
       lore:
       - "&7"
       - "&7Zde naleznete tagy související s RPG"
       - "&7Tyto tagy se dají získat pouze na RPG serveru"
       slot: 22
-    # Special options: ALL, PERM,
-    # ALL_CONTENT - will show all tags (need to add tags in content)
-    # ALL - will show all tags (not needed to add tags in content)
-    # PERM - just tags you have perms on
     special: "ALL"
-
   all:
     content: [] 
     item:
       displayName: "#898ec6&l» &7All tags"
-      #type: MATERIAL
       type: "YELLOW_STAINED_GLASS_PANE"
       lore:
       - "&7"
       - "&7Zde naleznete všechny tagy"
       slot: 24
     special: "ALL"
+```
