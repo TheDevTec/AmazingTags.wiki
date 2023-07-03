@@ -9,7 +9,7 @@ Tag can be a text that appears, for example, before a players's name. Player can
 In this file you can create or edit tags and items that will be in `/tag` menu. You ca also create categories, where you can put the tags to keep them sorted. I would personally recomend doing this if you have a large number of tags.
 
 
-* [Setting up Tags](./Tag-item-options)
+* [Setting up Tags](./Setting-up-Tags)
 * [Creating categories](./Creating-categories)
 * Developers Guide (TODO)
 
