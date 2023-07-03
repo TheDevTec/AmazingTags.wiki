@@ -251,4 +251,6 @@ Tags:
 
 <img src="https://i.imgur.com/g2CN6ry.png" alt="Example4" width="400" height="270">
 
+> Other head options [here](./Head-support)
+
 </details>
