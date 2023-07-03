@@ -94,16 +94,26 @@ tags:
     info: "Default tag"
     enabled: true # ALL tags enabled unless specified otherwise
 ```
-<img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/4cae2533-704b-4afc-a1f3-af2790eee770" alt="Example" width="351" height="267">
+What is info? As you can see in GUI.yml. In default item's lore is something like `%tag_info%`. So the text you write under the path `info` is gona replace placeholder `%tag_info%`. In menu this is gona look like this:
 
-<table border-style="hidden">
-  <tr>
-    <td> First </td>
-    <td> Second</td>
+<img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/4cae2533-704b-4afc-a1f3-af2790eee770" alt="Example 1 image" width="351" height="267">
 
-  </tr>
-</table>
 
+### Example 2
+> Some special commands and messages? What?
+```yml
+tags:
+  example:
+    tag: "&eExample tag &8&l|&7"
+    select:
+      commands:
+      - "say Selected Exampe tag"
+      messages:
+      - "Custom message! You selected Eample tag!! Wooo!!"
+```
+Yes. You can add special commands and messages. These are executed after selecting the tag.
+
+<img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/a526a8d8-bbe6-494e-b2e0-ac5a76444c38" alt="Example 2 image" width="351" height="267">
 
 
 
