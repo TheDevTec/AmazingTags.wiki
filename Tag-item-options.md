@@ -1,4 +1,3 @@
-# Tag items options
 > Setting up `tags` items.
 
 There is no need to use all available settings. The only think you need to set is tag's format.
