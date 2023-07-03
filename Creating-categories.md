@@ -185,4 +185,4 @@ After `/Tags` command we will see this:
 
 <img src="https://github.com/TheDevTec/AmazingTags/assets/57571924/47f33da0-65c7-406c-af32-968be56e40b8" alt="Menu image" width="348" height="253">
 
-Three items in menu. Three categories.
+Three items in menu. Three categories. After clicking on one of them, a menu with individual tags will open.
