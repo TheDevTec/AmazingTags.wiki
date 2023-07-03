@@ -1,11 +1,10 @@
-**Welcome to the AmazingTags wiki!**
-
-***
-
 # Description
-The plugin allows you to select tags depending on which tags you have permission for!
-Players can select tags from GUI (/tags)
-This plugin is very easy to set up and configure. You can easily create a new tag in-game.
+This plugin allows you to create tags for players. The player can then choose a tag to which he has permission. Tags are selected from menu that will show after executing command `/tag`.
+This plugin is very easy to set up and offers a lot of configurable options. You can easily create a new tag in-game.
+
+> What is tag?
+
+Tag can be a text that appears, for example, before a players's name. Player can select special tag from menu and in Tags.yml you are setting items (that will appear in menu) and tag formats.
 
 </br></br>
 
