@@ -8,6 +8,8 @@ tags:
 ```
 All other settings are completely optional. But this page is going to show you some examples anyway.
 
+## Some examples
+
 ### Example 1
 > We're starting slowly
 <!-- ![obrazek](https://github.com/TheDevTec/AmazingTags/assets/57571924/4cae2533-704b-4afc-a1f3-af2790eee770) -->
