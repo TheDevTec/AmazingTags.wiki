@@ -120,7 +120,7 @@ Yes. You can add special commands and messages. These are executed after selecti
 ### Example 3 - Boring type change
 > Just changing type of an item that will be in the menu.
 ```yml
-tags:´
+tags:
   devtec:
     tag: "!#15de95&lDevTec!#12f3e6 &7&l|"
     item:
