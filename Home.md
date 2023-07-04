@@ -45,5 +45,5 @@ Tag permission - In Config.yml. Default: `amazingtags.tag.%tagname%​`<br />
 
 ### Configuration
 * [Tag configuration](Tag-configuration)
-* GUI.yml
+* [GUI.yml](GUI.yml)
 * Config.yml
