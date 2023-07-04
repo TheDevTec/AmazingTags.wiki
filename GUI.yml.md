@@ -1,4 +1,4 @@
-> Here you can find the default GUI.yml.
+> Everything about GUI.yml file.
 
 Here you can find default GUI.yml file and all default settings.
 <details>
@@ -49,6 +49,8 @@ gui:
 
 </details>
 
+<br>
+
 ## Titles `title` and `categoryTitle`
 
 These titles are displayed when the menu is opened. `categoryTitle` is only used when a player is selecting tag from a category. ([creating categories](./Creating-categories)). `categoryTitle` also supports `%category%` placeholder, where name of category will be displayed.
@@ -58,6 +60,8 @@ gui:
   title: "!#8602e1&lAmazing!#c148f3!#c148f3&lTags!#f74c34"
   categoryTitle: "!#c148f3&lTags!#f74c34 &7&l- &3%category%"
 ```
+
+<br>
 
 ## Items
 
@@ -99,6 +103,7 @@ You need some placeholders, because this is not the final item. All possible pla
 Same options like [Default item](#default-item-default). The only difference is that it only appears one in the menu. And it works as tag resetter (right click and you will reset your tag selection).
 
 > BTS same [placeholder](#placeholders) options as previous item
+
 ```yml
 gui:
   items:
@@ -115,6 +120,30 @@ gui:
         owner: "%player%"
 ```
 
+### Next and previous buttons
+
+Do you need some explanation here? If there are so many tags that another page is needed, next and previous page buttons will be there waiting for you 😃.
+
+> No placeholders here!
+
+```yml
+gui:
+  items:
+    next:
+      displayName: "&cNext"
+      type: "PLAYER_HEAD"
+      head:
+        type: "VALUES"
+        owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZmNTVmMWIzMmMzNDM1YWMxYWIzZTVlNTM1YzUwYjUyNzI4NWRhNzE2ZTU0ZmU3MDFjOWI1OTM1MmFmYzFjIn19fQ=="
+      lore: []
+    previous:
+      displayName: "&cPrevious"
+      type: "PLAYER_HEAD"
+      head:
+        type: "VALUES"
+        owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc2OGVkYzI4ODUzYzQyNDRkYmM2ZWViNjNiZDQ5ZWQ1NjhjYTIyYTg1MmEwYTU3OGIyZjJmOWZhYmU3MCJ9fX0="
+      lore: []
+```
 
 
 ***
