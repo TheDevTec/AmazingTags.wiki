@@ -96,7 +96,7 @@ You need some placeholders, because this is not the final item. All possible pla
 
 ### Preview item (`preview`)
 
-Same options like [Default item](./GUI.yml/#default-item-default). The only difference is that it only appears one in the menu. And it works as tag resetter (right click and you will reset your tag selection).
+Same options like [Default item](#default-item-default). The only difference is that it only appears one in the menu. And it works as tag resetter (right click and you will reset your tag selection).
 
 > BTS same [placeholder](#placeholders) options as previous item
 ```yml
