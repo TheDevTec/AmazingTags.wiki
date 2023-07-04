@@ -49,9 +49,9 @@ gui:
 
 </details>
 
-### Titles `title` and `categoryTitle`
+## Titles `title` and `categoryTitle`
 
-These titles are displayed when the menu is opened. `categoryTitle` is only used in category menu ([creating categories](./Creating-categories))
+These titles are displayed when the menu is opened. `categoryTitle` is only used when a player is selecting tag from a category. ([creating categories](./Creating-categories)). `categoryTitle` also supports `%category%` placeholder, where name of category will be displayed.
 
 ```yml
 gui:
@@ -59,10 +59,61 @@ gui:
   categoryTitle: "!#c148f3&lTags!#f74c34 &7&l- &3%category%"
 ```
 
+## Items
 
+So... you can fully edit items! Yes! You just need to follow this guide ([ItemMaker](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker)). You can find there all options.
 
+### Default item (`default`)
 
+This item is default teg item that will show in menu. Of course, you can create custom item for each tag, but who would bother with that... right?
 
+```yml
+gui:
+  items:
+    default:
+      type: "NAME_TAG"
+      displayName: "&5&l» &7%tag_name%"
+      lore:
+      - "&7Info: &f%tag_info%"
+      - "&7Tag: &f%tag_format%"
+      - ""
+      - "%tag_format% &7%player%"
+      - ""
+      - "%tag_status%"
+```
+
+#### Placeholders
+
+You need some placeholders, because this is not the final item. All possible placeholders:
+
+| Placeholder | Description |
+| --- | --- |
+| %tag_name% | Tag's name. You can find this under `tags.<your_tag>.name` in Tags.yml or plugin will use `<your_tag>` as name. |
+| %tag_info% | Tag's info. You can find this under `tags.<your_tag>.info` in Tags.yml |
+| %tag_format% | Tag's format. You can find this under `tags.<your_tag>.tag` in Tags.yml |
+| %tag_status% | Tag's status. If player can choose this or not. (more in Config.yml) |
+| %player% | Just player's name |
+
+### Preview item (`preview`)
+
+Same options like [Default item](./GUI.yml/#default-item-default). The only difference is that it only appears one in the menu. And it works as tag resetter (right click and you will reset your tag selection).
+
+> BTS same [placeholder](#placeholders) options as previous item
+```yml
+gui:
+  items:
+    preview:
+      type: "PLAYER_HEAD"
+      displayName: "&5&lSelected tag:"
+      lore:
+      - "&7Selected: %tag_name%"
+      - "&7Tag: %tag_format%"
+      - "&7"
+      - "&7Rright click to reset tag"
+      head:
+        type: "PLAYER"
+        owner: "%player%"
+```
 
 
 
