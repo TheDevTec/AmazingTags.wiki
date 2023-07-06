@@ -40,8 +40,14 @@ Reload - `amazingtags.reload`<br />
 Create - `amazingtags.create`<br />
 Tag permission - In Config.yml. Default: `amazingtags.tag.%tagname%​`<br />
 
-### Placeholder:
-`%amazingtags_tag%​`
+### Placeholders:
+| Placeholder | Description |
+| --- | --- |
+| `%amazingtags_tag_format%` | Tag's format from Tags.yml |
+| `%amazingtags_tag_info` | Tag's information text |
+| `%amazingtags_tag_name%` | Tag's name, used path name or special 'name' setting |
+| `%amazingtags_tag_status%` | Tag's status |
+
 
 ### Configuration
 * [Tag configuration](Tag-configuration)
