@@ -17,8 +17,8 @@ _(click on a image to see an example)_
 
 * [TheAPI](https://www.spigotmc.org/resources/%E2%9C%85-theapi-%E2%9C%85-1-7-10-latest.72679/)
 * **Optional:**
-     * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - In our plugin you do not need PlaceholderAPI plugin to use our placeholders, but in other plugins you do need this plugin 😝 
-     * [ServerControlReloaded ](https://www.spigotmc.org/resources/%E2%9A%A1-server-control-reloaded-%E2%9A%A1-1-7-10-latest.71147/)- Our plugin that supports HEX and Gradient colors in chat
+     * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) - In our plugins, you do not need the PlaceholderAPI plugin to use our placeholders, but in other plugins, you do need this plugin 😝 
+     * [ServerControlReloaded ](https://www.spigotmc.org/resources/%E2%9A%A1-server-control-reloaded-%E2%9A%A1-1-7-10-latest.71147/)- Our plugin that supports HEX and Gradient colours in chat
 
 </br></br>
 
